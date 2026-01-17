@@ -1,97 +1,192 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Faculdade de Teologia do Brasil – FATB</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f2f2f2;
-    }
-    header {
-      background: #1f2a5a;
-      color: white;
-      padding: 30px 15px;
-      text-align: center;
-    }
-    nav {
-      background: #141c3a;
-      padding: 12px;
-      text-align: center;
-    }
-    nav a {
-      color: #fff;
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-    }
-    section {
-      background: #ffffff;
-      margin: 20px;
-      padding: 25px;
-      border-radius: 8px;
-    }
-    h2 {
-      color: #1f2a5a;
-    }
-    footer {
-      background: #1f2a5a;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      margin-top: 30px;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>FATB – Faculdade Teológica do Brasil</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* TOPO */
+header {
+  background: linear-gradient(135deg, #1f2d5a, #2f4fa3);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+header img {
+  max-width: 140px;
+  margin-bottom: 15px;
+}
+header h1 {
+  margin: 10px 0 5px;
+}
+header p {
+  margin: 4px 0;
+}
+
+/* MENU */
+nav {
+  background: #162047;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+nav a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  background: #2f4fa3;
+}
+
+/* SEÇÕES */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 20px;
+}
+section h2 {
+  text-align: center;
+  color: #1f2d5a;
+  margin-bottom: 30px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* CURSOS */
+.cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.curso {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.curso img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.curso h3 {
+  padding: 15px;
+  margin: 0;
+  color: #1f2d5a;
+}
+
+/* AVISO */
+.aviso {
+  background: #fff3cd;
+  border-left: 6px solid #ffc107;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* RODAPÉ */
+footer {
+  background: #1f2d5a;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+footer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+</style>
 </head>
+
 <body>
 
-<header>
-  <h1>Faculdade de Teologia do Brasil</h1>
-  <p>FATB – Cursos Livres em Teologia Cristã</p>
+<header id="inicio">
+  <img src="logo-fatb.png" alt="Logo FATB">
+  <h1>Faculdade Teológica do Brasil</h1>
+  <p><strong>FATB – Cursos Livres em Teologia Cristã</strong></p>
+  <p>Presidente: Reverendo Doutor M. S. Ribeiro</p>
+  <p>Fundada em 08 de Agosto de 1994</p>
 </header>
 
 <nav>
-  <a href="#">Início</a>
-  <a href="#">Cursos</a>
-  <a href="#">Inscrição</a>
-  <a href="#">Contato</a>
+  <a href="#inicio">Início</a>
+  <a href="#sobre">Quem Somos</a>
+  <a href="#cursos">Cursos</a>
+  <a href="#contato">Contato</a>
 </nav>
 
-<section>
+<section id="sobre">
   <h2>Quem Somos</h2>
-  <p>
-    A Faculdade de Teologia do Brasil (FATB) é uma instituição dedicada
-    à formação bíblica, teológica e ministerial, oferecendo
-    <strong>cursos livres</strong> para capacitação cristã.
-  </p>
+  <div class="card">
+    <p>
+      A <strong>Faculdade Teológica do Brasil (FATB)</strong> é uma instituição cristã
+      dedicada à formação bíblica, teológica e ministerial, oferecendo
+      <strong>cursos livres</strong> para capacitação de obreiros, líderes e membros,
+      com compromisso com a Palavra de Deus e o Reino.
+    </p>
+  </div>
 </section>
 
-<section>
-  <h2>Cursos Oferecidos</h2>
-  <ul>
-    <li>Teologia Básica</li>
-    <li>Teologia Intermediária</li>
-    <li>Teologia Avançada</li>
-    <li>Capelania Cristã</li>
-    <li>Liderança e Ministério</li>
-  </ul>
+<section id="cursos">
+  <h2>Cursos Livres Oferecidos</h2>
+  <div class="cursos">
+    <div class="curso">
+      <img src="teologia.jpg">
+      <h3>Teologia Sistemática</h3>
+    </div>
+    <div class="curso">
+      <img src="direito.jpg">
+      <h3>Direito Eclesiástico</h3>
+    </div>
+    <div class="curso">
+      <img src="pastoral.jpg">
+      <h3>Formação Pastoral</h3>
+    </div>
+    <div class="curso">
+      <img src="apocalipse.jpg">
+      <h3>Apocalipse – A Revelação</h3>
+    </div>
+  </div>
 </section>
 
 <section>
   <h2>Importante</h2>
-  <p>
-    Os cursos da FATB são classificados como
-    <strong>cursos livres</strong>,
-    conforme a legislação brasileira,
-    não sendo cursos de graduação reconhecidos pelo MEC.
-  </p>
+  <div class="aviso">
+    <p>
+      Os cursos oferecidos pela FATB são classificados como
+      <strong>cursos livres</strong>, conforme a legislação brasileira,
+      não sendo cursos de graduação reconhecidos pelo MEC.
+    </p>
+  </div>
 </section>
 
-<footer>
-  <p>© 2026 – Faculdade de Teologia do Brasil | FATB</p>
+<footer id="contato">
+  <p><strong>Mantenedora: CIMADESO</strong></p>
+  <p>CNPJ: 00.258.652/0001-20</p>
+  <p>Rua Alvino Belo da Silva, nº 53 – Cachoeiro de Itapemirim – ES</p>
+  <p>CEP: 29.304-370</p>
+  <p>Email: cimadeso2021@gmail.com</p>
+  <br>
+  <p>© FATB – Faculdade Teológica do Brasil</p>
+  <p><strong>PAZ – O MELHOR É PARA DEUS</strong></p>
 </footer>
 
 </body>
 </html>
+
